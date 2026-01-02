@@ -1,0 +1,26 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6957a9a26363be71980ecd9b",
+  "test_message": "What are your main features?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-02T11:19:19.605510",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, I couldn't locate relevant details about our main features in the current knowledge base. For detailed information on our features, please contact support directly.",
+      "sources": [],
+      "confidence": 0.4,
+      "related_topics": [
+        "Contact support",
+        "Features overview"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T10:58:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"I'm sorry, I couldn't locate relevant details about our main features in the current knowledge base. For detailed information on our features, please contact support directly.\",\n    \"sources\": [],\n    \"confidence\": 0.4,\n    \"related_topics\": [\"Contact support\", \"Features overview\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-19T10:58:56Z\"\n  }\n}"
+}

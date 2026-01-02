@@ -1,0 +1,58 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6957a9a26363be71980ecd9b",
+  "agent_purpose": "assistant",
+  "description": "Provides accurate customer support responses using website knowledge base with conversational context, sources, and confidence scores",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, I couldn't locate relevant details about our main features in the current knowledge base. For detailed information on our features, please contact support directly.",
+      "sources": [],
+      "confidence": 0.4,
+      "related_topics": [
+        "Contact support",
+        "Features overview"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T10:58:56Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, I couldn't locate relevant details about our main features in the current knowledge base. For detailed information on our features, please contact support directly.",
+      "sources": [],
+      "confidence": 0.4,
+      "related_topics": [
+        "Contact support",
+        "Features overview"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-19T10:58:56Z"
+    }
+  },
+  "test_timestamp": "2026-01-02T11:19:19.606996",
+  "test_passed": true
+}
